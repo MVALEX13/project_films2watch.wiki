@@ -12,4 +12,7 @@ To run the program on your machine, follow these instructions:
 * run the app using
 `flask run`
 
+* Then click on the link (may be something like `http://127.0.0.1:5000`)
+
+
 
