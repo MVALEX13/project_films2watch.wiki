@@ -6,7 +6,7 @@ This project made with Flask and SQLite aims to create a website in which users 
 
 
 To run the program on your machine, follow these instructions:
-* dowload the project on your local machine
+* download the project on your local machine `git clone https://github.com/MVALEX13/project_films2watch.git`
 
 * download the python librairies
 `pip install -r requirements.txt`
